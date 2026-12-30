@@ -1,0 +1,4 @@
+Place your compiled resume PDF in this folder and name it:
+Murali_Krishna_R_Resume.pdf
+
+That will enable the "Download Resume" button on the portfolio homepage.
